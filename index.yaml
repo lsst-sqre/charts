@@ -6936,6 +6936,18 @@ entries:
     version: 0.1.0
   redis:
   - apiVersion: v2
+    created: "2026-12-07T17:44:03.524120268Z"
+    description: Simple single-server Redis deployment with configurable storage
+    digest: ab608da486008fa61526dfa94d24b0ed35083a2953f8636fc80f3d2060133885
+    maintainers:
+    - name: rra
+    name: redis
+    sources:
+    - https://github.com/lsst-sqre/charts/tree/main/charts/redis
+    urls:
+    - https://github.com/lsst-sqre/charts/releases/download/redis-1.2.4/redis-1.2.4.tgz
+    version: 1.2.4
+  - apiVersion: v2
     created: "2026-11-02T18:25:03.245839104Z"
     description: Simple single-server Redis deployment with configurable storage
     digest: 79d72e538cec286cb8007854362cb9141a674d668e796f80553ec685bf7f4fcf
@@ -9064,4 +9076,4 @@ entries:
     urls:
     - https://github.com/lsst-sqre/charts/releases/download/vo-cutouts-0.1.0/vo-cutouts-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-02T18:25:03.246739029Z"
+generated: "2026-12-07T17:44:03.524764887Z"
